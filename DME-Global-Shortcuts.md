@@ -29,4 +29,4 @@ General Architecture
    GSE -->|Yes - send a Wimp Message| Client App[Hack message]
    GSE -->|No| GSE[Ignore the event]
 ```
--->
+//-->
