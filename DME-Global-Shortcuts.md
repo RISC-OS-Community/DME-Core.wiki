@@ -16,4 +16,15 @@ So DME GSE is meant to solve this exact problem and, combined with the DME-Core,
 The dynamic nature of the engine also makes it possible to install a new key combination without the need to restart anything. 
 
 Finally, because it can reveal conflicting combinations, a user will be able to change the app key or key combinations as it pleases the user and without having to change code in the client application.
-   
+
+## Architecture
+
+General Architecture
+
+```mermaid
+   flowchart LR
+   RISC OS[User generic key event] -->|detected by low-level routines (LLR)| LLR(Process Key event)
+   LLR --> GSE{Is this a key(s) event requested by a client App?}
+   GSE -->|Yes - send a Wimp Message| Client App[Hack message]
+   GSE -->|No| GSE[Ignore the event]
+```
