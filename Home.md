@@ -84,7 +84,7 @@ Here is a list of supported (and recommended) programming languages to use to bu
 
 - C (specifically ANSI C99)
 - BBC BASIC V (from release 1.05)
-- Lua (from release 5.43), given that Lua doesn't work on all old RIS COS releases, we recommend to use Lua only for building automation, not for core components
+- Lua (from release 5.43), given that Lua doesn't work on all old RISC OS releases, we recommend to use Lua only for building automation, not for core components
 
 We do not recommend to use Assembly (and we do not support it), this because one of the aim of the DME Suite is to be portable and easy to maintain. While assembly is not recommended (and, again, not supported), it's allowed to use small routines where it's strictly necessary and always in the context of a more maintainable language as C or BBC BASIC.
  
