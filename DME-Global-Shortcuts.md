@@ -22,11 +22,13 @@ Finally, because it can reveal conflicting combinations, a user will be able to 
 General Architecture
 
 <!-- mermaid does not yet works in the Wiki
+
 ```mermaid
    flowchart LR
    RISC OS[User generic key event] -->|detected by low-level routines (LLR)| LLR(Process Key event)
    LLR --> GSE{Is this a key(s) event requested by a client App?}
    GSE -->|Yes - send a Wimp Message| Client App[Hack message]
    GSE -->|No| GSE[Ignore the event]
-```
-//-->
+``` 
+
+-->
