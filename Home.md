@@ -75,6 +75,7 @@ What follow is a list of components for which the adaptation or the design and i
 
 - [DME Desk Base](DME-Desk-Base)
 - [DME Core](DME-Core)
+- [DME Theme Manager](DME-Theme-Manager)
 - [DME Launchpad](DME-Launchpad)
 - [DME Notify](DME-Notify)
 - [DME Global Shortcuts](DME-Global-Shortcuts)
