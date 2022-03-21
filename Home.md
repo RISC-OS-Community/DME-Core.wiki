@@ -19,7 +19,7 @@ RISC OS DME is, as mentioned, a "suite of components" which means a set of piece
 Given that the suite of components will be composed by many components in the end, to make the installation, maintenance (and also uninstallation if one would want that) easy, the entire suite will be based on the new RISC OS Packaging management format RiscPkg and will be installable (and removable) via the !PackMan tool.
 
 
-## DME-Core
+### DME-Core
 
 The DME-Core is the engine that manages all the RISC OS DME Suite components. 
 
@@ -32,7 +32,7 @@ That means, DME Core controls:
 
 If you are familiar with Linux, DME-Core works in a similar way to how systemd works, but it's not as complex as systemd and is designed to be easy to be controlled by an average user.
 
-## Components Categories
+#### Components Categories
 
 There are multiple categories of DME Suite components (also sometimes referred to as add-ons):
 
@@ -60,10 +60,7 @@ We are trying to reuse as much of existing components as possible, but, in order
 - Open Source (no exceptions, we need to be able to maintain such components even if the original author disappears for whatever reason) 
 - Stored on GitHub (so we can create build automation that is not insane and that doesn't have to deal with millions of different websites that may disappear overnight)
 - Stored on the RISC OS Community GitHub (in case the original user wants to change direction or close a repository, we must be able to continue to support the user base) 
-- Written in a fully supported programming language, at the moment those are:
-  - C
-  - BBC BASIC
-  - Lua
+- Written in a fully supported programming language (read Supported Programming Languages for more details)
 - Documented (possibly in English language)
 - Have Tests to validate the code functionalities as much as possible
 - be buildable from every system (so if they only build on your own computer, but not on everyone else, that makes your code NOT suitable, sorry)
@@ -80,3 +77,14 @@ What follow is a list of components for which the adaptation or the design and i
 - [DME Notify](DME-Notify)
 - [DME Global Shortcuts](DME-Global-Shortcuts)
 - [DME Window Extras](DME-Window-Extras)
+
+## Supported Programming Languages
+
+Here is a list of supported (and recommended) programming languages to use to build and maintain all the DME Suite components:
+
+- C (specifically ANSI C99)
+- BBC BASIC V (from release 1.05)
+- Lua (from release 5.43), given that Lua doesn't work on all old RIS COS releases, we recommend to use Lua only for building automation, not for core components
+
+We do not recommend to use Assembly (and we do not support it), this because one of the aim of the DME Suite is to be portable and easy to maintain. While assembly is not recommended (and, again, not supported), it's allowed to use small routines where it's strictly necessary and always in the context of a more maintainable language as C or BBC BASIC.
+ 
