@@ -4,19 +4,19 @@ Welcome to the DME wiki. This wiki and repository is part of the [RISC OS Deskto
 
 ## Introduction
 
-RISC OS is an Operating System developed by Acorn Computers back in the 80s and that has survived many years, but it's Desktop did not have had many improvements since back in the beginning of the 90s and this is particoularly true for the most modern incarnation of RISC OS called RISC OS 5 and developed and maintained by ROOL (RISC OS Open at https://riscosopen.org).
+RISC OS is an Operating System developed by Acorn Computers back in the 80s and that has survived many years, but it's Desktop has not had many improvements since back in the beginning of the 90s and this is particularly true for the most modern incarnation of RISC OS called RISC OS 5, which is developed and maintained by ROOL (RISC OS Open at https://riscosopen.org).
 
 A number of RISC OS user have many times requested certain improvements, and later on, with the introduction of the Raspberry Pi many more users have requested more modernisations around various aspect of the operating system, of which one is the Desktop Experience.
 
-The DME Suite project is an attempt (community driven) to build at least some of these improvements and try to modernise RISC OS Desktop as much as we can, given the small amount of free time each member of this small community has.
+The DME Suite project is an community driven attempt to build at least some of these improvements and try to modernise RISC OS Desktop as much as we can, given the small amount of free time each member of this small community has.
 
-Given that the RISC OS community in general seems to be divided between a small number of users that wish to keep RISC OS desktop as the original one from Acorn and a growing number of users that wish to experience a more modern Desktop, the nature of the DME is completely optional and can be added on a per user base just by using PackMan and installing the entire Suite (or even just part of it). So, in other words, if one doesn't need it then they can completely ignore it ;)
+Given that the RISC OS community in general seems to be divided between a small number of users that wish to keep RISC OS desktop as the original one from Acorn and a growing number of users that wish to experience a more modern Desktop, the nature of the DME is completely optional and can be added on a per user basis just by using PackMan and installing the entire Suite, or even just part of it. So, in other words, if one doesn't need it then they can completely ignore it! ;)
 
 ## General Architecture
 
 RISC OS DME is, as mentioned, a "suite of components" which means a set of pieces that can be installed on a RISC OS system and that will provide certain features in order to achieve the goals described above.
 
-Given that the suite of components will be composed by many components in the end, to make the installation, maintenance (and also uninstallation if one would want that) easy, the entire suite will be based on the new RISC OS Packaging management format RiscPkg and will be installable (and removable) via !PackMan tool.
+Given that the suite of components will be composed by many components in the end, to make the installation, maintenance (and also uninstallation if one would want that) easy, the entire suite will be based on the new RISC OS Packaging management format RiscPkg and will be installable (and removable) via the !PackMan tool.
 
 
 ## DME-Core
@@ -34,7 +34,7 @@ If you are familiar with Linux, DME-Core works in a similar way to how systemd w
 
 ## Components Categories
 
-There are multiple categories of DME Suite components (also referred sometimes as add-on):
+There are multiple categories of DME Suite components (also sometimes referred to as add-ons):
 
 - Global Components, these are the "macro components" that provide vital features like:
   - Global keyboard short-cuts
@@ -51,15 +51,15 @@ There are multiple categories of DME Suite components (also referred sometimes a
 - Desktop Apps
   - A suite of added apps on top of the traditional and existing ones
 
-Another important aspect of the DME Suite is that it's being designed to allow a much control from the user as possible, but without compromising performance or creating bloated components.
+Another important aspect of the DME Suite is that it's being designed to allow as much control from the user as possible, but without compromising performance or creating bloated components.
 
-## We are trying to avoid to have to reinvent the wheel, unless is necessary
+## We are trying to avoid to have to reinvent the wheel, unless it is necessary
 
-We are trying to reuse as much existing components as possible, but, in order for an existing component to be suitable for the DME Suite, such components have to present the following requirements:
+We are trying to reuse as much of existing components as possible, but, in order for an existing component to be suitable for the DME Suite, such components have to present the following requirements:
 
-- Open Source (no exceptions, we need to be able to maintain such components even if the original author disappear for whatever reason) 
+- Open Source (no exceptions, we need to be able to maintain such components even if the original author disappears for whatever reason) 
 - Stored on GitHub (so we can create build automation that is not insane and that doesn't have to deal with millions of different websites that may disappear overnight)
-- Stored on the RISC OS Community GitHub (in case the original user wants to change direction or close a repository, we much be able to continue to support the user base) 
+- Stored on the RISC OS Community GitHub (in case the original user wants to change direction or close a repository, we must be able to continue to support the user base) 
 - Written in a fully supported programming language, at the moment those are:
   - C
   - BBC BASIC
