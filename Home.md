@@ -73,9 +73,9 @@ We are trying to reuse as much existing components as possible, but, in order fo
 
 What follow is a list of components for which the adaptation or the design and implementation is undergoing (or is completed):
 
-- DME Desktop Base
-- DME Core
-- DME Launchpad
-- DME Notify
-- DME Global Shortcuts
-- DME Window Extras
+- [DME Desk Base](DME-Desk-Base)
+- [DME Core](DME-Core)
+- [DME Launchpad](DME-Launchpad)
+- [DME Notify](DME-Notify)
+- [DME Global Shortcuts](DME-Global-Shortcuts)
+- [DME Window Extras](DME-Window-Extras)
