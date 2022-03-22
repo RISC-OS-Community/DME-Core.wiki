@@ -7,7 +7,7 @@ Release 1 of DME GSE uses an hidden window to ensure it can receive all key comb
 
 In future releases, also the hidden window approach will be replaced with a dedicated module that works like SocketWatch and sends a POLLWORD to DME GSE when a specific key or key combination has been pressed by a user.
 
-[^1]: Given the misunderstanding from the original author of DeepKeys (for which we totally respect his copyright and desire [more details here](https://github.com/RISC-OS-Community/DME-Global-Shortcuts/discussions/2)), GSE is not going to use DeepKeys and we'll figure out an alternative way to achieve the required feature. This in order to avoid any further misunderstanding.
+[^1]: Given the misunderstanding from the original author of DeepKeys (for which we totally respect his copyright and desire not to release DeepKeys as Open Source, [more details here](https://github.com/RISC-OS-Community/DME-Global-Shortcuts/discussions/2)), GSE is not going to use DeepKeys and we'll figure out an alternative way to achieve the required feature. This in order to avoid any further misunderstanding.
 
 ### Why do we need DME GSE?
 
